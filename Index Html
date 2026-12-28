@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS.SS.I | Sanwariya Seth Industry</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff8e8;color:#333}
+header{background:linear-gradient(90deg,#ffcc00,#ff7800,#e53935);padding:25px;text-align:center;color:white}
+header h1{font-size:36px;margin:5px}
+nav{text-align:center;padding:15px;background:#333;color:white}
+section{padding:25px;text-align:center}
+.card{background:white;margin:12px auto;padding:18px;max-width:400px;border-radius:12px;box-shadow:0 2px 8px #ddd}
+button{background:#168b43;color:white;padding:13px 22px;border:0;border-radius:8px;font-size:16px}
+footer{background:#333;color:white;padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h2>जय श्री सांवरिया सेठ 🙏</h2>
+<h1>MS.SS.I</h1>
+<p>Wholesale & Retail Food Products</p>
+<p>गुणवत्ता और विश्वास की पहचान</p>
+</header>
+<nav>Home | Products | About Us | Contact</nav>
+<section>
+<h2>हमारे उत्पाद | Our Products</h2>
+<div class="card"><h3>मुरमुरा | Murmura</h3><p>थोक और खुदरा उपलब्ध</p></div>
+<div class="card"><h3>भुना चना | Roasted Chana</h3><p>थोक और खुदरा उपलब्ध</p></div>
+<div class="card"><h3>पोहा | Poha</h3><p>थोक और खुदरा उपलब्ध</p></div>
+<div class="card"><h3>मूंगफली | Peanuts</h3><p>थोक और खुदरा उपलब्ध</p></div>
+<h2>ऑर्डर करें | Place Your Order</h2>
+<p>ऑर्डर के लिए WhatsApp पर संपर्क करें।</p>
+<button onclick="window.open('https://wa.me/919140288025','_blank')">WhatsApp Order</button>
+</section>
+<footer>
+<p>MS.SS.I – Sanwariya Seth Industry</p>
+<p>पलिया कलां, जिला खीरी, उत्तर प्रदेश</p>
+<p>धन्यवाद! 🙏</p>
+</footer>
+</body>
+</html>
